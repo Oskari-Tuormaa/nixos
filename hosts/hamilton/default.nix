@@ -13,6 +13,7 @@
     ../../modules/features/packet.nix
     ../../modules/features/glyphie.nix
     ../../modules/features/fingerprint.nix
+    ../../modules/services/dropbox.nix
   ];
 
   hardware.bluetooth.enable = true;
